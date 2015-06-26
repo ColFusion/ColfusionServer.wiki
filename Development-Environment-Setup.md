@@ -1,1 +1,8 @@
 ## A set of steps to setup local development environment
+
+1. Install java 8 and you favorite java IDE (we use Eclipse mostly. If you also get Eclipse, make sure it is Eclipse Java EE IDE for Web Developers). You might also need to instal Maven separately on you machine.
+2. Install Tomcat 8.
+3. Clone code to your local machine.
+4. Import project as Existing Maven Project into your IDE.
+5. Add 
+ 
