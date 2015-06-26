@@ -11,3 +11,5 @@
 5. If you need openrefine:
  1. First you need to build the project by right clicking on the build.xml file in Eclipse Project Explorer and then select Run->Ant Build
  2. In Eclipse Project Explorer find Refine.launch file, right click on it and select run
+
+Open Colfusion in the browser and enjoy.
