@@ -9,4 +9,5 @@
 7. In the Project Explorer, expand the Servers node and then its child. Double click to edit server.xml file. Scroll all the way down and remove "##${maven.build.timestamp}" from the path attribute of the context tag.
 8. In the colfusionserverutils project, go to the main/resources and create config.properties file and redefine those properties from config_default.properties file values of which need to be different on your machine.
 9. Do the same as in step 8, but in test/resources folder now (note that the file that you need to create should be named config_test.properties).
+10. Download Pentaho code from https://github.com/ColFusion/PentahoKettle to any place on you machine.
  
