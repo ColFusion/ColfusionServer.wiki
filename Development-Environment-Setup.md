@@ -7,4 +7,5 @@
 5. Add Tomcat 8 as a server. For that on the servers tab (view) click on add server and select Tomcat 8 and the location where you put the server on your local machine. 
 6. Add colfusionwar to the Tomcat server. Right click on the server in the servers tab and select Add and Remove ... and move colfusionserverwar from Available to Configured. Expand the node and see that it has four child nodes.
 7. In the Project Explorer, expand the Servers node and then its child. Double click to edit server.xml file. Scroll all the way down and remove "##${maven.build.timestamp}" from the path attribute of the context tag.
+8. In the colfusionserverutils project, go to the main/resources and create config.properties file and redefine those properties from config_default.properties file values of which need to be different on your machine.
  
